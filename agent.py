@@ -1,4 +1,3 @@
-from groq import Groq
 import pandas as pd
 import os
 from groq import Groq
