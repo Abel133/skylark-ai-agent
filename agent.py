@@ -3,9 +3,7 @@ import pandas as pd
 import os
 
 
-client = Groq(
-    api_key=os.getenv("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")
-)
+client = Groq(api_key=os.getenv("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"))
 
 def answer_query(question, deals_df, work_df):
 
